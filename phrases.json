@@ -5736,5 +5736,62 @@
     ],
     "dialog_zh": "A：你昨天让我早走了，明天能再放我一天假吗？B：别得寸进尺了。",
     "tip": "常带半开玩笑的警告语气，熟人之间用很自然，对上级慎用；说自己见好就收用 I won't push my luck。也可说 Don't press your luck。"
+  },
+  {
+    "phrase": "I'm beat.",
+    "slug": "im-beat-again",
+    "sent_at": "2026-11-29 08:00",
+    "literal": "我被打败了",
+    "meaning": "我累坏了、累死了（非常疲惫）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Want to grab dinner after work?"
+      },
+      {
+        "who": "B",
+        "en": "Maybe another time. I'm beat — I just want to go home and sleep."
+      }
+    ],
+    "dialog_zh": "A：下班后一起吃个晚饭吗？B：改天吧。我累坏了，只想回家睡觉。",
+    "tip": "口语里很常见，意思是“累坏了”而不是“被打了”；不要说 I'm beaten（那是“被打败/被打”）。更强的说法 I'm dead beat / I'm exhausted，同义的还有 I'm wiped out。"
+  },
+  {
+    "phrase": "I'm sold.",
+    "slug": "im-sold-again",
+    "sent_at": "2026-11-29 08:00",
+    "literal": "我被卖掉了",
+    "meaning": "我被说服了／我心动了，就这么定了（对提议、产品等表示接受）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "It's half price this week, and it comes with free delivery."
+      },
+      {
+        "who": "B",
+        "en": "Free delivery too? Okay, I'm sold."
+      }
+    ],
+    "dialog_zh": "A：这周半价，还免费送货。B：还包邮？好，我心动了，买了。",
+    "tip": "语气轻松，常在听完对方的理由或优惠后说；不是“我被卖了”。说被什么说服可用 I'm sold on the idea；还没被说服说 I'm not sold on it yet。"
+  },
+  {
+    "phrase": "Let me sleep on it.",
+    "slug": "let-me-sleep-on-it-again",
+    "sent_at": "2026-11-29 08:00",
+    "literal": "让我在上面睡一觉",
+    "meaning": "让我考虑一晚／好好想想再决定",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "So, are you taking the job offer?"
+      },
+      {
+        "who": "B",
+        "en": "It's a big move. Let me sleep on it and I'll tell you tomorrow."
+      }
+    ],
+    "dialog_zh": "A：那你接不接这个工作邀请？B：这可是大变动。让我考虑一晚，明天告诉你。",
+    "tip": "用来委婉地推迟做决定，不显得拒绝；on it 不能省（Let me sleep 是“让我睡吧”）。也常说 I'll sleep on it / Why don't you sleep on it?"
   }
 ]

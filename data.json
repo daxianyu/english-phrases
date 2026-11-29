@@ -9426,5 +9426,102 @@
   "audio": null,
   "link": "https://www.voakorea.com/a/7457068.html",
   "link_title": "[VOA 매일 영어] 당신의 운을 너무 믿지 마세요. 욕심 부리지 마세요. Don't push your luck."
+ },
+ {
+  "phrase": "I'm beat.",
+  "slug": "im-beat-again",
+  "sent_at": "2026-11-29 08:00",
+  "literal": "我被打败了",
+  "meaning": "我累坏了、累死了（非常疲惫）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Want to grab dinner after work?"
+   },
+   {
+    "who": "B",
+    "en": "Maybe another time. I'm beat — I just want to go home and sleep."
+   }
+  ],
+  "dialog_zh": "A：下班后一起吃个晚饭吗？B：改天吧。我累坏了，只想回家睡觉。",
+  "tip": "口语里很常见，意思是“累坏了”而不是“被打了”；不要说 I'm beaten（那是“被打败/被打”）。更强的说法 I'm dead beat / I'm exhausted，同义的还有 I'm wiped out。",
+  "audios": [
+   "media/im-beat-again-1.mp3",
+   "media/im-beat-again-2.mp3",
+   "media/im-beat-again-3.mp3"
+  ],
+  "transcripts": [
+   "I think you have to get some rest. You look extremely tired. I'm beat. It's because I worked a 12-hour shift for the past three days.",
+   "...or very tired. Another way of saying, I'm beat is, I'm dead, D-E-A-D, dead.",
+   "For now, oh, could I crash on your couch? I'm beat. And that's the end of this words in their stories."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/2591858.html",
+  "link_title": "[English with Yoo] I'm beat"
+ },
+ {
+  "phrase": "I'm sold.",
+  "slug": "im-sold-again",
+  "sent_at": "2026-11-29 08:00",
+  "literal": "我被卖掉了",
+  "meaning": "我被说服了／我心动了，就这么定了（对提议、产品等表示接受）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "It's half price this week, and it comes with free delivery."
+   },
+   {
+    "who": "B",
+    "en": "Free delivery too? Okay, I'm sold."
+   }
+  ],
+  "dialog_zh": "A：这周半价，还免费送货。B：还包邮？好，我心动了，买了。",
+  "tip": "语气轻松，常在听完对方的理由或优惠后说；不是“我被卖了”。说被什么说服可用 I'm sold on the idea；还没被说服说 I'm not sold on it yet。",
+  "audios": [
+   "media/im-sold-again-1.mp3",
+   "media/im-sold-again-2.mp3"
+  ],
+  "transcripts": [
+   "Sold! Sold! I'm sold! Sold! See, this is very...",
+   "here this is even a two-player like Mortal Kombat Fighter game, I'm playing this dude! But, I'm sold! Shut up and take my money! But, in the little maid one, aww, little maid..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.youtube.com/watch?v=989voqtVncE",
+  "link_title": "I'm sold on this gacha game because its not a gacha game"
+ },
+ {
+  "phrase": "Let me sleep on it.",
+  "slug": "let-me-sleep-on-it-again",
+  "sent_at": "2026-11-29 08:00",
+  "literal": "让我在上面睡一觉",
+  "meaning": "让我考虑一晚／好好想想再决定",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "So, are you taking the job offer?"
+   },
+   {
+    "who": "B",
+    "en": "It's a big move. Let me sleep on it and I'll tell you tomorrow."
+   }
+  ],
+  "dialog_zh": "A：那你接不接这个工作邀请？B：这可是大变动。让我考虑一晚，明天告诉你。",
+  "tip": "用来委婉地推迟做决定，不显得拒绝；on it 不能省（Let me sleep 是“让我睡吧”）。也常说 I'll sleep on it / Why don't you sleep on it?",
+  "audios": [
+   "media/let-me-sleep-on-it-again-1.mp3",
+   "media/let-me-sleep-on-it-again-2.mp3",
+   "media/let-me-sleep-on-it-again-3.mp3"
+  ],
+  "transcripts": [
+   "And honey, we don't have to decide right this minute. Let's just sleep on it. And after a good night's sleep, we can make up our minds and go buy it after.",
+   "But I didn't decide on taking the job yet. I still need to sleep on it. Why would you need to sleep on it? It's an amazing opportunity. Well...",
+   "I need to sleep on it before I make a decision."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/wi588/1703961.html",
+  "link_title": "美国习惯用语第588讲"
  }
 ]
