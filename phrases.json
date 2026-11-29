@@ -5793,5 +5793,62 @@
     ],
     "dialog_zh": "A：那你接不接这个工作邀请？B：这可是大变动。让我考虑一晚，明天告诉你。",
     "tip": "用来委婉地推迟做决定，不显得拒绝；on it 不能省（Let me sleep 是“让我睡吧”）。也常说 I'll sleep on it / Why don't you sleep on it?"
+  },
+  {
+    "phrase": "I'm game.",
+    "slug": "im-game-again",
+    "sent_at": "2026-11-29 15:30",
+    "literal": "我是游戏",
+    "meaning": "我愿意／算我一个（乐意参加某个提议，尤其是有点新鲜或有挑战的事）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "We're thinking of trying that new hiking trail on Saturday. Want to come?"
+      },
+      {
+        "who": "B",
+        "en": "Sure, I'm game. What time are we leaving?"
+      }
+    ],
+    "dialog_zh": "A：我们打算周六去走那条新的徒步路线，你来吗？B：好啊，算我一个。几点出发？",
+    "tip": "语气轻松爽快，表示“我乐意试试”，和 I'm in / Count me in 接近；不是“我是游戏”。想说愿意做某事可用 I'm game for that / I'm game to try。"
+  },
+  {
+    "phrase": "Cut it out.",
+    "slug": "cut-it-out-again",
+    "sent_at": "2026-11-29 15:30",
+    "literal": "把它剪掉",
+    "meaning": "别闹了／住手，别再这样了（让对方停止烦人的言行）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Hey, did you see your hair this morning? It looks like a bird's nest!"
+      },
+      {
+        "who": "B",
+        "en": "Cut it out. I'm not in the mood today."
+      }
+    ],
+    "dialog_zh": "A：嘿，你今早看到你的头发没？像个鸟窝！B：别闹了，我今天没心情。",
+    "tip": "用于熟人之间，语气有点不耐烦；对长辈或正式场合别用。半开玩笑地说也可以表示“少来了”。同义：Knock it off / Stop it。"
+  },
+  {
+    "phrase": "It's on me.",
+    "slug": "its-on-me-again",
+    "sent_at": "2026-11-29 15:30",
+    "literal": "它在我身上",
+    "meaning": "我请客／这次我来付",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Let's split the bill."
+      },
+      {
+        "who": "B",
+        "en": "No, no, put your wallet away. It's on me tonight."
+      }
+    ],
+    "dialog_zh": "A：我们AA吧。B：不不，把钱包收起来。今晚我请。",
+    "tip": "常说 This one's on me / Dinner's on me；注意 That's on me 多指“是我的错／我负责”，别弄混。别人请你时可以说 Next one's on me（下次我请）。"
   }
 ]

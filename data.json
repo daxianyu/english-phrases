@@ -9523,5 +9523,102 @@
   "audio": null,
   "link": "https://www.voachinese.com/a/wi588/1703961.html",
   "link_title": "美国习惯用语第588讲"
+ },
+ {
+  "phrase": "I'm game.",
+  "slug": "im-game-again",
+  "sent_at": "2026-11-29 15:30",
+  "literal": "我是游戏",
+  "meaning": "我愿意／算我一个（乐意参加某个提议，尤其是有点新鲜或有挑战的事）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "We're thinking of trying that new hiking trail on Saturday. Want to come?"
+   },
+   {
+    "who": "B",
+    "en": "Sure, I'm game. What time are we leaving?"
+   }
+  ],
+  "dialog_zh": "A：我们打算周六去走那条新的徒步路线，你来吗？B：好啊，算我一个。几点出发？",
+  "tip": "语气轻松爽快，表示“我乐意试试”，和 I'm in / Count me in 接近；不是“我是游戏”。想说愿意做某事可用 I'm game for that / I'm game to try。",
+  "audios": [
+   "media/im-game-again-1.mp3",
+   "media/im-game-again-2.mp3"
+  ],
+  "transcripts": [
+   "What do you think I'm game means? Is it I am interested in your plan?",
+   "The answer is A. I am interested in your plan. I'm game is not a promise to take part in plans that are usually"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://learningenglish.voanews.com/a/5658705.html",
+  "link_title": "English @ the Movies: I'm game"
+ },
+ {
+  "phrase": "Cut it out.",
+  "slug": "cut-it-out-again",
+  "sent_at": "2026-11-29 15:30",
+  "literal": "把它剪掉",
+  "meaning": "别闹了／住手，别再这样了（让对方停止烦人的言行）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Hey, did you see your hair this morning? It looks like a bird's nest!"
+   },
+   {
+    "who": "B",
+    "en": "Cut it out. I'm not in the mood today."
+   }
+  ],
+  "dialog_zh": "A：嘿，你今早看到你的头发没？像个鸟窝！B：别闹了，我今天没心情。",
+  "tip": "用于熟人之间，语气有点不耐烦；对长辈或正式场合别用。半开玩笑地说也可以表示“少来了”。同义：Knock it off / Stop it。",
+  "audios": [
+   "media/cut-it-out-again-1.mp3",
+   "media/cut-it-out-again-2.mp3",
+   "media/cut-it-out-again-3.mp3"
+  ],
+  "transcripts": [
+   "You really need to stop bothering me. You're getting all my nerves. So cut it out. Come on. It's just for fun. It's not funny.",
+   "[Chinese] Cut it out! [Chinese] I said cut it out! That means stop it! Oh, cut it out! [Chinese]",
+   "China in September. He said he told Putin to cut it out. Obama said he wanted to speak directly to"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/2664595.html",
+  "link_title": "[English with Yoo] Cut it out"
+ },
+ {
+  "phrase": "It's on me.",
+  "slug": "its-on-me-again",
+  "sent_at": "2026-11-29 15:30",
+  "literal": "它在我身上",
+  "meaning": "我请客／这次我来付",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Let's split the bill."
+   },
+   {
+    "who": "B",
+    "en": "No, no, put your wallet away. It's on me tonight."
+   }
+  ],
+  "dialog_zh": "A：我们AA吧。B：不不，把钱包收起来。今晚我请。",
+  "tip": "常说 This one's on me / Dinner's on me；注意 That's on me 多指“是我的错／我负责”，别弄混。别人请你时可以说 Next one's on me（下次我请）。",
+  "audios": [
+   "media/its-on-me-again-1.mp3",
+   "media/its-on-me-again-2.mp3",
+   "media/its-on-me-again-3.mp3"
+  ],
+  "transcripts": [
+   "Let's review. When someone says it's on me, it simply means that they will pay the entire",
+   "It's on me. This one's on me. Dinner's on me tonight.",
+   "I'm going to pay for lunch. Lunch is on me or it's on me. You can use this anytime. You decide to pay for"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/2466666.html",
+  "link_title": "[English with Yoo] It's on me"
  }
 ]
