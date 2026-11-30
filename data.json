@@ -9620,5 +9620,104 @@
   "audio": null,
   "link": "https://www.voakorea.com/a/2466666.html",
   "link_title": "[English with Yoo] It's on me"
+ },
+ {
+  "phrase": "You bet.",
+  "slug": "you-bet-again",
+  "sent_at": "2026-11-30 08:00",
+  "literal": "你打赌",
+  "meaning": "当然！没问题！（爽快答应；也可用来回应道谢，相当于“不客气”）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Could you give me a ride to the airport tomorrow?"
+   },
+   {
+    "who": "B",
+    "en": "You bet. What time is your flight?"
+   }
+  ],
+  "dialog_zh": "A：明天能送我去机场吗？B：当然没问题。你几点的航班？",
+  "tip": "美式口语，语气热情随意；回应 Thanks 时说 You bet 就是“不客气”。别和 I bet（我敢说／我猜）混淆。",
+  "audios": [
+   "media/you-bet-again-1.mp3",
+   "media/you-bet-again-2.mp3",
+   "media/you-bet-again-3.mp3"
+  ],
+  "transcripts": [
+   "I'm hosting the Super Bowl party again at my house. Can you make it? You bet. How can I miss it? It was so much fun. Is it a potluck like last year?",
+   "Help today, you thank a friend who has helped you move. You bet. What are friends for? Your pal says.",
+   "For me, you ask, as one of your parents hands you a gift, you bet comes the reply."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/1840042.html",
+  "link_title": "You bet"
+ },
+ {
+  "phrase": "It's a steal.",
+  "slug": "its-a-steal-again",
+  "sent_at": "2026-11-30 08:00",
+  "literal": "这是偷来的",
+  "meaning": "太划算了／简直白捡（价格便宜得不像话）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I got this jacket for thirty bucks at the outlet."
+   },
+   {
+    "who": "B",
+    "en": "Thirty? It's a steal! It looks really expensive."
+   }
+  ],
+  "dialog_zh": "A：这件夹克我在奥特莱斯三十块买的。B：三十？太划算了！看起来很贵的样子。",
+  "tip": "steal 在这里是名词“便宜货”，和偷无关；也常说 What a steal! / at that price, it's a steal。反义：It's a rip-off（太坑了）。",
+  "audios": [
+   "media/its-a-steal-again-1.mp3",
+   "media/its-a-steal-again-2.mp3",
+   "media/its-a-steal-again-3.mp3"
+  ],
+  "transcripts": [
+   "Li Hua, I know that. But when something is a very good deal, we say it's a steal. Oh, you're a little bit too. You're a little bit too.",
+   "That's a steal. Ooh, that's a steal. That's a steal. [Chinese] Wow, really?",
+   "I'm glad you're honest with me, Li Hua. Not everything at a yard sale is a real steal. You've just saved me ten bucks!"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/pa192/1785125.html",
+  "link_title": "流行美语第192课"
+ },
+ {
+  "phrase": "That rings a bell.",
+  "slug": "that-rings-a-bell-again",
+  "sent_at": "2026-11-30 08:00",
+  "literal": "那敲响了铃",
+  "meaning": "听着耳熟／有点印象（但想不太起来）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Do you remember a guy named Kevin from the conference?"
+   },
+   {
+    "who": "B",
+    "en": "Hmm, that rings a bell, but I can't picture his face."
+   }
+  ],
+  "dialog_zh": "A：你记得会上一个叫 Kevin 的人吗？B：嗯，有点耳熟，但想不起他长什么样。",
+  "tip": "表示模糊的印象，不是“完全记得”；否定说 It doesn't ring a bell，问别人用 Does that ring a bell?（注意动词用原形 ring）。",
+  "audios": [
+   "media/that-rings-a-bell-again-1.mp3",
+   "media/that-rings-a-bell-again-2.mp3",
+   "media/that-rings-a-bell-again-3.mp3"
+  ],
+  "transcripts": [
+   "For example, George Snazelfish. That name doesn't ring a bell. Number three.",
+   "This name rings a bell, but I can't remember why. This name rings a bell, but I can't remember why. This name rings a bell, but I can't remember why.",
+   "Example, I can't remember his name, but his face rings a bell. Explanation. In this example, the person cannot recall..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.youtube.com/watch?v=aoLZAjOcxp4",
+  "link_title": "How to learn English: Idioms with Bells"
  }
 ]

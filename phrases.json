@@ -5850,5 +5850,62 @@
     ],
     "dialog_zh": "A：我们AA吧。B：不不，把钱包收起来。今晚我请。",
     "tip": "常说 This one's on me / Dinner's on me；注意 That's on me 多指“是我的错／我负责”，别弄混。别人请你时可以说 Next one's on me（下次我请）。"
+  },
+  {
+    "phrase": "You bet.",
+    "slug": "you-bet-again",
+    "sent_at": "2026-11-30 08:00",
+    "literal": "你打赌",
+    "meaning": "当然！没问题！（爽快答应；也可用来回应道谢，相当于“不客气”）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Could you give me a ride to the airport tomorrow?"
+      },
+      {
+        "who": "B",
+        "en": "You bet. What time is your flight?"
+      }
+    ],
+    "dialog_zh": "A：明天能送我去机场吗？B：当然没问题。你几点的航班？",
+    "tip": "美式口语，语气热情随意；回应 Thanks 时说 You bet 就是“不客气”。别和 I bet（我敢说／我猜）混淆。"
+  },
+  {
+    "phrase": "It's a steal.",
+    "slug": "its-a-steal-again",
+    "sent_at": "2026-11-30 08:00",
+    "literal": "这是偷来的",
+    "meaning": "太划算了／简直白捡（价格便宜得不像话）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I got this jacket for thirty bucks at the outlet."
+      },
+      {
+        "who": "B",
+        "en": "Thirty? It's a steal! It looks really expensive."
+      }
+    ],
+    "dialog_zh": "A：这件夹克我在奥特莱斯三十块买的。B：三十？太划算了！看起来很贵的样子。",
+    "tip": "steal 在这里是名词“便宜货”，和偷无关；也常说 What a steal! / at that price, it's a steal。反义：It's a rip-off（太坑了）。"
+  },
+  {
+    "phrase": "That rings a bell.",
+    "slug": "that-rings-a-bell-again",
+    "sent_at": "2026-11-30 08:00",
+    "literal": "那敲响了铃",
+    "meaning": "听着耳熟／有点印象（但想不太起来）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Do you remember a guy named Kevin from the conference?"
+      },
+      {
+        "who": "B",
+        "en": "Hmm, that rings a bell, but I can't picture his face."
+      }
+    ],
+    "dialog_zh": "A：你记得会上一个叫 Kevin 的人吗？B：嗯，有点耳熟，但想不起他长什么样。",
+    "tip": "表示模糊的印象，不是“完全记得”；否定说 It doesn't ring a bell，问别人用 Does that ring a bell?（注意动词用原形 ring）。"
   }
 ]
