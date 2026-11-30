@@ -5907,5 +5907,62 @@
     ],
     "dialog_zh": "A：你记得会上一个叫 Kevin 的人吗？B：嗯，有点耳熟，但想不起他长什么样。",
     "tip": "表示模糊的印象，不是“完全记得”；否定说 It doesn't ring a bell，问别人用 Does that ring a bell?（注意动词用原形 ring）。"
+  },
+  {
+    "phrase": "Take a rain check.",
+    "slug": "take-a-rain-check-again",
+    "sent_at": "2026-11-30 15:30",
+    "literal": "拿一张雨票（因下雨改期的票）",
+    "meaning": "这次先不了，改天吧（婉拒邀请，但表示以后还想去）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "We're grabbing drinks after work. Want to come?"
+      },
+      {
+        "who": "B",
+        "en": "I'd love to, but I'll have to take a rain check. I'm swamped tonight."
+      }
+    ],
+    "dialog_zh": "A：我们下班去喝一杯，来吗？B：很想去，不过这次只能改天了，今晚忙死了。",
+    "tip": "常说 I'll take a rain check / Can I take a rain check? / Rain check?；它暗示“以后还想去”，真想拒绝别用它。"
+  },
+  {
+    "phrase": "Don't hold your breath.",
+    "slug": "dont-hold-your-breath-again",
+    "sent_at": "2026-11-30 15:30",
+    "literal": "别屏住呼吸",
+    "meaning": "别指望了／别抱太大希望（那事短时间内不太可能发生）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Do you think the landlord will fix the heater this week?"
+      },
+      {
+        "who": "B",
+        "en": "Don't hold your breath. He took a month to fix the sink."
+      }
+    ],
+    "dialog_zh": "A：你觉得房东这周会修暖气吗？B：别指望了，上次修水槽他拖了一个月。",
+    "tip": "带点无奈或调侃；也常说 I wouldn't hold my breath（我可不抱希望）。后面可接 waiting for… / for…。"
+  },
+  {
+    "phrase": "Suit yourself.",
+    "slug": "suit-yourself-again",
+    "sent_at": "2026-11-30 15:30",
+    "literal": "适合你自己",
+    "meaning": "随你便／你自己看着办（对方不听建议时说）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I'm not wearing a jacket. It's not that cold."
+      },
+      {
+        "who": "B",
+        "en": "Suit yourself. Don't blame me if you freeze."
+      }
+    ],
+    "dialog_zh": "A：我不穿外套了，没那么冷。B：随你便，冻着了别怪我。",
+    "tip": "语气常带点“我劝过了，你不听就算了”，可能显得冷淡；想中性地表示“你决定”用 It's up to you。"
   }
 ]

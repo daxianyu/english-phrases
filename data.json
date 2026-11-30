@@ -9719,5 +9719,104 @@
   "audio": null,
   "link": "https://www.youtube.com/watch?v=aoLZAjOcxp4",
   "link_title": "How to learn English: Idioms with Bells"
+ },
+ {
+  "phrase": "Take a rain check.",
+  "slug": "take-a-rain-check-again",
+  "sent_at": "2026-11-30 15:30",
+  "literal": "拿一张雨票（因下雨改期的票）",
+  "meaning": "这次先不了，改天吧（婉拒邀请，但表示以后还想去）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "We're grabbing drinks after work. Want to come?"
+   },
+   {
+    "who": "B",
+    "en": "I'd love to, but I'll have to take a rain check. I'm swamped tonight."
+   }
+  ],
+  "dialog_zh": "A：我们下班去喝一杯，来吗？B：很想去，不过这次只能改天了，今晚忙死了。",
+  "tip": "常说 I'll take a rain check / Can I take a rain check? / Rain check?；它暗示“以后还想去”，真想拒绝别用它。",
+  "audios": [
+   "media/take-a-rain-check-again-1.mp3",
+   "media/take-a-rain-check-again-2.mp3",
+   "media/take-a-rain-check-again-3.mp3"
+  ],
+  "transcripts": [
+   "Oh man, well I shouldn't have known man, but I'll have to take a rain check. This weekend I'm going to a crazy monkey convention.",
+   "might ask you to go for a coffee. I'll have to take a rain check. My house is a mess and I really need to get it clean.",
+   "at after he said, hey, you have to finish one more project. So I had to tell my coworkers, hey, I've got to take a rain check. Let's do this at another time. I still want to get dinner and drinks with you guys, but we have to do a."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/5424620.html",
+  "link_title": "抖英语--take a rain check"
+ },
+ {
+  "phrase": "Don't hold your breath.",
+  "slug": "dont-hold-your-breath-again",
+  "sent_at": "2026-11-30 15:30",
+  "literal": "别屏住呼吸",
+  "meaning": "别指望了／别抱太大希望（那事短时间内不太可能发生）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Do you think the landlord will fix the heater this week?"
+   },
+   {
+    "who": "B",
+    "en": "Don't hold your breath. He took a month to fix the sink."
+   }
+  ],
+  "dialog_zh": "A：你觉得房东这周会修暖气吗？B：别指望了，上次修水槽他拖了一个月。",
+  "tip": "带点无奈或调侃；也常说 I wouldn't hold my breath（我可不抱希望）。后面可接 waiting for… / for…。",
+  "audios": [
+   "media/dont-hold-your-breath-again-1.mp3",
+   "media/dont-hold-your-breath-again-2.mp3",
+   "media/dont-hold-your-breath-again-3.mp3"
+  ],
+  "transcripts": [
+   "Oh no, that's okay. Evan said he would help. He has a truck. Evan, don't hold your breath waiting for him. He said he'd help me move, then never showed up.",
+   "appointment with our CEO. Could you arrange the appointment for me? I can try but don't hold your breath. [Korean] CEO, Chief Executive…",
+   "…he said he expects to give us all a nice increase in our pay this winter, but don't hold your breath, friend. Don't you remember he made the same promise two years ago and we're"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://learningenglish.voanews.com/a/english-in-a-minute-dont-hold-your-breath/2833784.html",
+  "link_title": "English in a Minute: Don't Hold Your Breath"
+ },
+ {
+  "phrase": "Suit yourself.",
+  "slug": "suit-yourself-again",
+  "sent_at": "2026-11-30 15:30",
+  "literal": "适合你自己",
+  "meaning": "随你便／你自己看着办（对方不听建议时说）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I'm not wearing a jacket. It's not that cold."
+   },
+   {
+    "who": "B",
+    "en": "Suit yourself. Don't blame me if you freeze."
+   }
+  ],
+  "dialog_zh": "A：我不穿外套了，没那么冷。B：随你便，冻着了别怪我。",
+  "tip": "语气常带点“我劝过了，你不听就算了”，可能显得冷淡；想中性地表示“你决定”用 It's up to you。",
+  "audios": [
+   "media/suit-yourself-again-1.mp3",
+   "media/suit-yourself-again-2.mp3",
+   "media/suit-yourself-again-3.mp3"
+  ],
+  "transcripts": [
+   "by someone you thought was a friend. I'm sure there's a reasonable explanation. Suit yourself, but don't say I didn't warn you. [Korean]",
+   "I'm sure there's a reasonable explanation. Suit yourself, but don't say I didn't warn you.",
+   "that he doesn't want you to help him. And in this situation you can say, OK, suit yourself, do as you please, carry those heavy boxes by yourself. But I think that you..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/7380365.html",
+  "link_title": "[VOA 매일 영어] 못 들은 걸로 할게요. I'm going to pretend you didn't say that."
  }
 ]
