@@ -9917,5 +9917,104 @@
   "audio": null,
   "link": "https://www.voakorea.com/a/2812252.html",
   "link_title": "[English with Yoo] Over my dead body"
+ },
+ {
+  "phrase": "Big deal.",
+  "slug": "big-deal",
+  "sent_at": "2026-12-01 15:30",
+  "literal": "大事／大交易",
+  "meaning": "（It's no big deal）没什么大不了；单说 Big deal. 多带讽刺：那又怎样／有什么了不起",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Sorry I'm late. Traffic was crazy."
+   },
+   {
+    "who": "B",
+    "en": "No big deal. We haven't started yet."
+   }
+  ],
+  "dialog_zh": "A：抱歉我迟到了，路上堵得厉害。B：没什么大不了的，我们还没开始呢。",
+  "tip": "最常用的是 It's no big deal / It's not a big deal（没关系、小事一桩），以及 What's the big deal?（有什么大不了的？）。单独冷冷地说 Big deal. 是讽刺“那又怎样”，对别人炫耀的事这么说会显得不屑，要注意语气。",
+  "audios": [
+   "media/big-deal-1.mp3",
+   "media/big-deal-2.mp3",
+   "media/big-deal-3.mp3"
+  ],
+  "transcripts": [
+   "Yeah, we had an argument, but you know what? I'm not going to gossip about it. It's no big deal I will talk to him directly. Don't make a fuss. Right don't make a fuss about",
+   "I had a different font in mind. Bonk, really? What was the big deal? Exactly, I tried to explain that the overall content and messaging of the present",
+   "I said, don't sweat it. It's not a big deal. Come on, let's order pizza and drinks. In size."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/7219680.html",
+  "link_title": "[VOA 매일 영어] 호들갑 떨지 마세요. Don't make a fuss."
+ },
+ {
+  "phrase": "Come on.",
+  "slug": "come-on",
+  "sent_at": "2026-12-01 15:30",
+  "literal": "过来／来吧",
+  "meaning": "得了吧／别这样嘛／快点（催促、劝说、表示不信或不满）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I don't think I can do this."
+   },
+   {
+    "who": "B",
+    "en": "Come on, you've got this!"
+   }
+  ],
+  "dialog_zh": "A：我觉得我做不到。B：别这样嘛，你肯定行！",
+  "tip": "含义全靠语调：上扬、轻快是鼓励或催促（Come on, let's go!）；拖长、下降（Come o-on…）是“得了吧，别闹了”，表示不信或不耐烦。常和后半句连用：Come on, relax. / Come on, don't be like that.",
+  "audios": [
+   "media/come-on-1.mp3",
+   "media/come-on-2.mp3",
+   "media/come-on-3.mp3"
+  ],
+  "transcripts": [
+   "Can I borrow your car? No way! Come on, don't be like that, I just need it for a quick errand. Sorry John, I cannot lend it to you.",
+   "You are such a worryword! I just can't help it. I like the plan for the worst. It's a habit. Come on, relax! I'm sure the car will be fine. Alright, fine.",
+   "And let's just say it's not always as impressive as it sounds. Oh you sure? Come on, don't rain on my parade. I'm not trying to be a party pooper. Maybe the chef has improved..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/7383687.html",
+  "link_title": "[VOA 매일 영어] 봐 주세요. Have a heart."
+ },
+ {
+  "phrase": "Give me a break.",
+  "slug": "give-me-a-break",
+  "sent_at": "2026-12-01 15:30",
+  "literal": "给我一个休息",
+  "meaning": "饶了我吧／得了吧，别扯了（嫌对方要求过分、批评太苛刻或说法太离谱）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "You still haven't finished the report?"
+   },
+   {
+    "who": "B",
+    "en": "Give me a break! I only got it this morning."
+   }
+  ],
+  "dialog_zh": "A：你报告还没写完？B：饶了我吧！我今天早上才拿到。",
+  "tip": "常带不耐烦或不相信的语气，对上司或长辈直接说显得冲；礼貌地求通融要说 Could you give me a break (just this once)?。注意它通常不是“让我休息一下”，想休息请说 I need a break / Can we take a break?",
+  "audios": [
+   "media/give-me-a-break-1.mp3",
+   "media/give-me-a-break-2.mp3",
+   "media/give-me-a-break-3.mp3"
+  ],
+  "transcripts": [
+   "aren't doing bad things. I know you only do good things. Hey, give me a break. Another way we...",
+   "once. Could you give me a break? Can we just forget it? Give me a break. Paddle on a...",
+   "I only coughed after you had let go of the ball. There's no way I made you miss. Give me a break. You should have finished my... ...what's the problem? I said..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://learningenglish.voanews.com/a/6329218.html",
+  "link_title": "Everyday Grammar TV: Give Me a Break!"
  }
 ]

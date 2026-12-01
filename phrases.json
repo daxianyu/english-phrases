@@ -6021,5 +6021,62 @@
     ],
     "dialog_zh": "A：我在考虑在脸上纹个身。B：休想！我绝不同意！",
     "tip": "语气很强、带夸张，多用于家人朋友之间半开玩笑或态度坚决地反对；正式场合别用，可改说 I'm totally against it。"
+  },
+  {
+    "phrase": "Big deal.",
+    "slug": "big-deal",
+    "sent_at": "2026-12-01 15:30",
+    "literal": "大事／大交易",
+    "meaning": "（It's no big deal）没什么大不了；单说 Big deal. 多带讽刺：那又怎样／有什么了不起",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Sorry I'm late. Traffic was crazy."
+      },
+      {
+        "who": "B",
+        "en": "No big deal. We haven't started yet."
+      }
+    ],
+    "dialog_zh": "A：抱歉我迟到了，路上堵得厉害。B：没什么大不了的，我们还没开始呢。",
+    "tip": "最常用的是 It's no big deal / It's not a big deal（没关系、小事一桩），以及 What's the big deal?（有什么大不了的？）。单独冷冷地说 Big deal. 是讽刺“那又怎样”，对别人炫耀的事这么说会显得不屑，要注意语气。"
+  },
+  {
+    "phrase": "Come on.",
+    "slug": "come-on",
+    "sent_at": "2026-12-01 15:30",
+    "literal": "过来／来吧",
+    "meaning": "得了吧／别这样嘛／快点（催促、劝说、表示不信或不满）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I don't think I can do this."
+      },
+      {
+        "who": "B",
+        "en": "Come on, you've got this!"
+      }
+    ],
+    "dialog_zh": "A：我觉得我做不到。B：别这样嘛，你肯定行！",
+    "tip": "含义全靠语调：上扬、轻快是鼓励或催促（Come on, let's go!）；拖长、下降（Come o-on…）是“得了吧，别闹了”，表示不信或不耐烦。常和后半句连用：Come on, relax. / Come on, don't be like that."
+  },
+  {
+    "phrase": "Give me a break.",
+    "slug": "give-me-a-break",
+    "sent_at": "2026-12-01 15:30",
+    "literal": "给我一个休息",
+    "meaning": "饶了我吧／得了吧，别扯了（嫌对方要求过分、批评太苛刻或说法太离谱）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "You still haven't finished the report?"
+      },
+      {
+        "who": "B",
+        "en": "Give me a break! I only got it this morning."
+      }
+    ],
+    "dialog_zh": "A：你报告还没写完？B：饶了我吧！我今天早上才拿到。",
+    "tip": "常带不耐烦或不相信的语气，对上司或长辈直接说显得冲；礼貌地求通融要说 Could you give me a break (just this once)?。注意它通常不是“让我休息一下”，想休息请说 I need a break / Can we take a break?"
   }
 ]
