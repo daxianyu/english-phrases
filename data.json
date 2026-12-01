@@ -9818,5 +9818,104 @@
   "audio": null,
   "link": "https://www.voakorea.com/a/7380365.html",
   "link_title": "[VOA 매일 영어] 못 들은 걸로 할게요. I'm going to pretend you didn't say that."
+ },
+ {
+  "phrase": "Be my guest.",
+  "slug": "be-my-guest",
+  "sent_at": "2026-12-01 08:00",
+  "literal": "做我的客人",
+  "meaning": "请便／尽管用（客气地同意对方的请求）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Mind if I use your charger for a minute?"
+   },
+   {
+    "who": "B",
+    "en": "Be my guest. It's right by the couch."
+   }
+  ],
+  "dialog_zh": "A：我用一下你的充电器行吗？B：请便，就在沙发旁边。",
+  "tip": "用来回答 Can I…? / Do you mind if I…?，意思接近 Go ahead / Sure；语气友好大方。语调冷淡时也可表示“你要做就做吧，我不拦着”。",
+  "audios": [
+   "media/be-my-guest-1.mp3",
+   "media/be-my-guest-2.mp3",
+   "media/be-my-guest-3.mp3"
+  ],
+  "transcripts": [
+   "John, can I borrow your car? Of course. Be my guest. Thank you so much. No problem. Just be sure to fill up the gas tank with...",
+   "May I use your fax machine? Sure, be my guest. Oh, you have a brand new fax machine. Yes, it's...",
+   "Anita, yeah. Can I borrow that file please? Be my guest. Thank you."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/6947290.html",
+  "link_title": "[VOA 매일 영어] 그렇게 하세요. Be my guest."
+ },
+ {
+  "phrase": "Knock yourself out.",
+  "slug": "knock-yourself-out",
+  "sent_at": "2026-12-01 08:00",
+  "literal": "把你自己打晕",
+  "meaning": "尽管去做吧／随便用、随便吃（随意地允许）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Can I have some of these cookies?"
+   },
+   {
+    "who": "B",
+    "en": "Knock yourself out. I made way too many."
+   }
+  ],
+  "dialog_zh": "A：这些饼干我能吃点吗？B：随便吃，我做太多了。",
+  "tip": "很随意的口语，比 Be my guest 更轻松；朋友之间常用。也常带讽刺：“你想折腾就去吧，我可不掺和”。别理解成真的“打晕自己”。",
+  "audios": [
+   "media/knock-yourself-out-1.mp3",
+   "media/knock-yourself-out-2.mp3",
+   "media/knock-yourself-out-3.mp3"
+  ],
+  "transcripts": [
+   "Here, take my tickets. Are you sure? Knock yourself out. I know the drummer, so I hear that band all the time. What?",
+   "Hey, do you mind if I borrow your car to pick up Katie from the airport? Sure, go ahead. Knock yourself out. Thanks.",
+   "I just baked six dozen cookies. Knock yourself out. Your mom might say to you when you ask if you can eat a..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://learningenglish.voanews.com/a/7071060.html",
+  "link_title": "English in a Minute: Knock Yourself Out"
+ },
+ {
+  "phrase": "Over my dead body.",
+  "slug": "over-my-dead-body",
+  "sent_at": "2026-12-01 08:00",
+  "literal": "除非从我的尸体上跨过去",
+  "meaning": "休想／我绝不同意（强烈反对）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I'm thinking of getting a tattoo on my face."
+   },
+   {
+    "who": "B",
+    "en": "Over my dead body!"
+   }
+  ],
+  "dialog_zh": "A：我在考虑在脸上纹个身。B：休想！我绝不同意！",
+  "tip": "语气很强、带夸张，多用于家人朋友之间半开玩笑或态度坚决地反对；正式场合别用，可改说 I'm totally against it。",
+  "audios": [
+   "media/over-my-dead-body-1.mp3",
+   "media/over-my-dead-body-2.mp3",
+   "media/over-my-dead-body-3.mp3"
+  ],
+  "transcripts": [
+   "Hey, I like to take your sister out on a date. Would you let me? Over my dead body you will date my little sister. Why not? Because you're my... [Korean]",
+   "who's been divorced two times already, you'll only do it over my dead body.",
+   "family home and use the money to go on a vacation. Mother, over my dead body. This house has been in our family for generations, and I want to"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/2812252.html",
+  "link_title": "[English with Yoo] Over my dead body"
  }
 ]

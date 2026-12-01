@@ -5964,5 +5964,62 @@
     ],
     "dialog_zh": "A：我不穿外套了，没那么冷。B：随你便，冻着了别怪我。",
     "tip": "语气常带点“我劝过了，你不听就算了”，可能显得冷淡；想中性地表示“你决定”用 It's up to you。"
+  },
+  {
+    "phrase": "Be my guest.",
+    "slug": "be-my-guest",
+    "sent_at": "2026-12-01 08:00",
+    "literal": "做我的客人",
+    "meaning": "请便／尽管用（客气地同意对方的请求）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Mind if I use your charger for a minute?"
+      },
+      {
+        "who": "B",
+        "en": "Be my guest. It's right by the couch."
+      }
+    ],
+    "dialog_zh": "A：我用一下你的充电器行吗？B：请便，就在沙发旁边。",
+    "tip": "用来回答 Can I…? / Do you mind if I…?，意思接近 Go ahead / Sure；语气友好大方。语调冷淡时也可表示“你要做就做吧，我不拦着”。"
+  },
+  {
+    "phrase": "Knock yourself out.",
+    "slug": "knock-yourself-out",
+    "sent_at": "2026-12-01 08:00",
+    "literal": "把你自己打晕",
+    "meaning": "尽管去做吧／随便用、随便吃（随意地允许）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Can I have some of these cookies?"
+      },
+      {
+        "who": "B",
+        "en": "Knock yourself out. I made way too many."
+      }
+    ],
+    "dialog_zh": "A：这些饼干我能吃点吗？B：随便吃，我做太多了。",
+    "tip": "很随意的口语，比 Be my guest 更轻松；朋友之间常用。也常带讽刺：“你想折腾就去吧，我可不掺和”。别理解成真的“打晕自己”。"
+  },
+  {
+    "phrase": "Over my dead body.",
+    "slug": "over-my-dead-body",
+    "sent_at": "2026-12-01 08:00",
+    "literal": "除非从我的尸体上跨过去",
+    "meaning": "休想／我绝不同意（强烈反对）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I'm thinking of getting a tattoo on my face."
+      },
+      {
+        "who": "B",
+        "en": "Over my dead body!"
+      }
+    ],
+    "dialog_zh": "A：我在考虑在脸上纹个身。B：休想！我绝不同意！",
+    "tip": "语气很强、带夸张，多用于家人朋友之间半开玩笑或态度坚决地反对；正式场合别用，可改说 I'm totally against it。"
   }
 ]
