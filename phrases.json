@@ -6135,5 +6135,62 @@
     ],
     "dialog_zh": "A：我真受够了周末加班。B：我懂你，这个月大家都很难熬。",
     "tip": "重点是“我理解你”，不是“我听见了”；常接 but 表示理解但有不同意见：I hear you, but we still need to finish it today. 只说听到声音时用 I can hear you。"
+  },
+  {
+    "phrase": "You said it.",
+    "slug": "you-said-it",
+    "sent_at": "2026-12-02 15:30",
+    "literal": "你说了它",
+    "meaning": "说得太对了／可不是嘛（完全同意对方刚说的话，尤其是抱怨或感慨）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Mondays are the worst."
+      },
+      {
+        "who": "B",
+        "en": "You said it. I could barely get out of bed this morning."
+      }
+    ],
+    "dialog_zh": "A：周一真是最糟糕的。B：可不是嘛，我今早差点起不来床。",
+    "tip": "重音落在 said 上，语气爽快、带共鸣，相当于 You can say that again；别理解成“这话是你说的（不是我）”。在点餐等场合也可表示“听你的／就这么办”。"
+  },
+  {
+    "phrase": "Don't get me started.",
+    "slug": "dont-get-me-started",
+    "sent_at": "2026-12-02 15:30",
+    "literal": "别让我开始",
+    "meaning": "别提了／一说起来我就没完（对某事很不满，一开口就停不下来）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "How's the new manager?"
+      },
+      {
+        "who": "B",
+        "en": "Don't get me started. He changes the plan every single day."
+      }
+    ],
+    "dialog_zh": "A：新经理怎么样？B：别提了，他每天都改计划。",
+    "tip": "带无奈或抱怨的语气，常说成 Don't even get me started 加强语气；要点名话题用 on：Don't get me started on traffic. 说完往往紧接着吐槽，并不是真的不想说。"
+  },
+  {
+    "phrase": "Give it a rest.",
+    "slug": "give-it-a-rest",
+    "sent_at": "2026-12-02 15:30",
+    "literal": "让它休息一下",
+    "meaning": "别再说了／省省吧（让对方停止唠叨、抱怨或纠缠某事）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I still think you should've taken that job."
+      },
+      {
+        "who": "B",
+        "en": "Give it a rest, will you? I've already made my decision."
+      }
+    ],
+    "dialog_zh": "A：我还是觉得你当初该接那份工作。B：别再说了行吗？我已经决定了。",
+    "tip": "语气不耐烦，对朋友家人用可以，对上司或陌生人显得不礼貌；和“休息”无关，别跟 get some rest（去休息）混淆。"
   }
 ]

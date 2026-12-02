@@ -10113,5 +10113,100 @@
   "audio": null,
   "link": "https://www.voakorea.com/a/7148372.html",
   "link_title": "[VOA 매일 영어] 한물갔다. 전성기가 지났다. I'm over the hill."
+ },
+ {
+  "phrase": "You said it.",
+  "slug": "you-said-it",
+  "sent_at": "2026-12-02 15:30",
+  "literal": "你说了它",
+  "meaning": "说得太对了／可不是嘛（完全同意对方刚说的话，尤其是抱怨或感慨）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "Mondays are the worst."
+   },
+   {
+    "who": "B",
+    "en": "You said it. I could barely get out of bed this morning."
+   }
+  ],
+  "dialog_zh": "A：周一真是最糟糕的。B：可不是嘛，我今早差点起不来床。",
+  "tip": "重音落在 said 上，语气爽快、带共鸣，相当于 You can say that again；别理解成“这话是你说的（不是我）”。在点餐等场合也可表示“听你的／就这么办”。",
+  "audios": [
+   "media/you-said-it-1.mp3"
+  ],
+  "transcripts": [
+   "I was standing in line for over two hours. Oh, that's a long time. You said it! They made me take off my shoes, take off my hat, remove my belt..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/eng25-84/1572096.html",
+  "link_title": "美语训练班第84课"
+ },
+ {
+  "phrase": "Don't get me started.",
+  "slug": "dont-get-me-started",
+  "sent_at": "2026-12-02 15:30",
+  "literal": "别让我开始",
+  "meaning": "别提了／一说起来我就没完（对某事很不满，一开口就停不下来）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "How's the new manager?"
+   },
+   {
+    "who": "B",
+    "en": "Don't get me started. He changes the plan every single day."
+   }
+  ],
+  "dialog_zh": "A：新经理怎么样？B：别提了，他每天都改计划。",
+  "tip": "带无奈或抱怨的语气，常说成 Don't even get me started 加强语气；要点名话题用 on：Don't get me started on traffic. 说完往往紧接着吐槽，并不是真的不想说。",
+  "audios": [
+   "media/dont-get-me-started-1.mp3",
+   "media/dont-get-me-started-2.mp3",
+   "media/dont-get-me-started-3.mp3"
+  ],
+  "transcripts": [
+   "[Chinese narration] Oh, thanks so much! But, Yang Chen, don't get me started on my hair. [Chinese] I was butchered a couple of years ago...",
+   "They really know their way around computers and technology. Don't get me started about the birds and the bees! I think my 12-year-old niece knows more...",
+   "I heard you've been working with David lately. How do you like working with him? Don't even get me started. Working with David has been an absolute nightmare. Is it that bad? Working with..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/american-cafe-22/920004.html",
+  "link_title": "美语咖啡屋 22"
+ },
+ {
+  "phrase": "Give it a rest.",
+  "slug": "give-it-a-rest",
+  "sent_at": "2026-12-02 15:30",
+  "literal": "让它休息一下",
+  "meaning": "别再说了／省省吧（让对方停止唠叨、抱怨或纠缠某事）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I still think you should've taken that job."
+   },
+   {
+    "who": "B",
+    "en": "Give it a rest, will you? I've already made my decision."
+   }
+  ],
+  "dialog_zh": "A：我还是觉得你当初该接那份工作。B：别再说了行吗？我已经决定了。",
+  "tip": "语气不耐烦，对朋友家人用可以，对上司或陌生人显得不礼貌；和“休息”无关，别跟 get some rest（去休息）混淆。",
+  "audios": [
+   "media/give-it-a-rest-1.mp3",
+   "media/give-it-a-rest-2.mp3",
+   "media/give-it-a-rest-3.mp3"
+  ],
+  "transcripts": [
+   "[Chinese dialogue] Give it a rest, Li Hua. I told you, I can't move quickly and carry all of your bags as well.",
+   "[Chinese dialogue] Give it a rest, Li Hua. We finally got here. Anyway, you weren't much help.",
+   "I'm starting to get tired of carrying stuff for you. These bags are heavy! Give it a rest, Larry! [Chinese dialogue]"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/pa122/1781808.html",
+  "link_title": "流行美语第122课"
  }
 ]
