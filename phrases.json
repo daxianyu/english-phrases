@@ -6078,5 +6078,62 @@
     ],
     "dialog_zh": "A：你报告还没写完？B：饶了我吧！我今天早上才拿到。",
     "tip": "常带不耐烦或不相信的语气，对上司或长辈直接说显得冲；礼貌地求通融要说 Could you give me a break (just this once)?。注意它通常不是“让我休息一下”，想休息请说 I need a break / Can we take a break?"
+  },
+  {
+    "phrase": "No kidding.",
+    "slug": "no-kidding",
+    "sent_at": "2026-12-02 08:00",
+    "literal": "不开玩笑",
+    "meaning": "真的假的？／不会吧！（表示惊讶）；也可带点讽刺：那还用说／可不是嘛",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I just got the job at Google!"
+      },
+      {
+        "who": "B",
+        "en": "No kidding! That's amazing. Congratulations!"
+      }
+    ],
+    "dialog_zh": "A：我刚拿到谷歌的工作了！B：真的假的！太厉害了，恭喜你！",
+    "tip": "语调决定意思：上扬、兴奋是“真的吗？”；平淡、下降（No kidding.）是“这还用你说”，对别人说显而易见的事时会带讽刺。还可放句首表示“说真的”：No kidding, it took me three hours."
+  },
+  {
+    "phrase": "That makes two of us.",
+    "slug": "that-makes-two-of-us",
+    "sent_at": "2026-12-02 08:00",
+    "literal": "那就成了我们两个",
+    "meaning": "我也是／我也一样（同意对方的感受或处境）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I'm so tired, I could sleep for a week."
+      },
+      {
+        "who": "B",
+        "en": "That makes two of us. This project is killing me."
+      }
+    ],
+    "dialog_zh": "A：我累死了，能睡上一个礼拜。B：我也一样，这个项目快把我累垮了。",
+    "tip": "只用来接对方说自己的感受或状况（I'm starving / I have no idea），比 Me too 更口语、带点共鸣感；反过来说 That makes one of us 是“我可不这么觉得”。"
+  },
+  {
+    "phrase": "I hear you.",
+    "slug": "i-hear-you",
+    "sent_at": "2026-12-02 08:00",
+    "literal": "我听到你了",
+    "meaning": "我理解你的意思／感受（表示共情或认可对方的观点，不一定同意）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I'm so sick of working weekends."
+      },
+      {
+        "who": "B",
+        "en": "I hear you. It's been a rough month for everyone."
+      }
+    ],
+    "dialog_zh": "A：我真受够了周末加班。B：我懂你，这个月大家都很难熬。",
+    "tip": "重点是“我理解你”，不是“我听见了”；常接 but 表示理解但有不同意见：I hear you, but we still need to finish it today. 只说听到声音时用 I can hear you。"
   }
 ]

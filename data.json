@@ -10016,5 +10016,102 @@
   "audio": null,
   "link": "https://learningenglish.voanews.com/a/6329218.html",
   "link_title": "Everyday Grammar TV: Give Me a Break!"
+ },
+ {
+  "phrase": "No kidding.",
+  "slug": "no-kidding",
+  "sent_at": "2026-12-02 08:00",
+  "literal": "不开玩笑",
+  "meaning": "真的假的？／不会吧！（表示惊讶）；也可带点讽刺：那还用说／可不是嘛",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I just got the job at Google!"
+   },
+   {
+    "who": "B",
+    "en": "No kidding! That's amazing. Congratulations!"
+   }
+  ],
+  "dialog_zh": "A：我刚拿到谷歌的工作了！B：真的假的！太厉害了，恭喜你！",
+  "tip": "语调决定意思：上扬、兴奋是“真的吗？”；平淡、下降（No kidding.）是“这还用你说”，对别人说显而易见的事时会带讽刺。还可放句首表示“说真的”：No kidding, it took me three hours.",
+  "audios": [
+   "media/no-kidding-1.mp3",
+   "media/no-kidding-2.mp3"
+  ],
+  "transcripts": [
+   "It felt like I was dodging bullets every day. [Chinese narration] No kidding. How long?",
+   "[Chinese dialogue] No kidding! Introduce her to me!"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/eng-25-10/2655653.html",
+  "link_title": "美语训练班第10课"
+ },
+ {
+  "phrase": "That makes two of us.",
+  "slug": "that-makes-two-of-us",
+  "sent_at": "2026-12-02 08:00",
+  "literal": "那就成了我们两个",
+  "meaning": "我也是／我也一样（同意对方的感受或处境）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I'm so tired, I could sleep for a week."
+   },
+   {
+    "who": "B",
+    "en": "That makes two of us. This project is killing me."
+   }
+  ],
+  "dialog_zh": "A：我累死了，能睡上一个礼拜。B：我也一样，这个项目快把我累垮了。",
+  "tip": "只用来接对方说自己的感受或状况（I'm starving / I have no idea），比 Me too 更口语、带点共鸣感；反过来说 That makes one of us 是“我可不这么觉得”。",
+  "audios": [
+   "media/that-makes-two-of-us-1.mp3",
+   "media/that-makes-two-of-us-2.mp3",
+   "media/that-makes-two-of-us-3.mp3"
+  ],
+  "transcripts": [
+   "It feels like there's just not enough time in the day to get everything done. Well that makes two of us. I've been pulling late nights trying to catch up, but it never seems to end.",
+   "That makes two of us. You're not the only one who feels that way, count me in.",
+   "It feels like there's just not enough time in the day to get everything done. [Korean narration] That makes two of us."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/7496793.html",
+  "link_title": "[VOA 매일 영어] 나도 마찬가지예요. That makes two of us."
+ },
+ {
+  "phrase": "I hear you.",
+  "slug": "i-hear-you",
+  "sent_at": "2026-12-02 08:00",
+  "literal": "我听到你了",
+  "meaning": "我理解你的意思／感受（表示共情或认可对方的观点，不一定同意）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I'm so sick of working weekends."
+   },
+   {
+    "who": "B",
+    "en": "I hear you. It's been a rough month for everyone."
+   }
+  ],
+  "dialog_zh": "A：我真受够了周末加班。B：我懂你，这个月大家都很难熬。",
+  "tip": "重点是“我理解你”，不是“我听见了”；常接 but 表示理解但有不同意见：I hear you, but we still need to finish it today. 只说听到声音时用 I can hear you。",
+  "audios": [
+   "media/i-hear-you-1.mp3",
+   "media/i-hear-you-2.mp3",
+   "media/i-hear-you-3.mp3"
+  ],
+  "transcripts": [
+   "Over the hill now, life seems to be moving at lightning speed. How about you? I hear you, time flies! I'm right there with you! Over the hill and feeling the-",
+   "That's full at work and at home. But what does it all mean in the end? All is in vain. I hear you. Just enjoy life. Right, maybe that's the key to feeling like a true...",
+   "Sometimes I just dig my own grave by procrastinating or getting distracted. Yeah, I hear you. It's important to learn from our mistakes and not be pitant. Definitely. I don't..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/7148372.html",
+  "link_title": "[VOA 매일 영어] 한물갔다. 전성기가 지났다. I'm over the hill."
  }
 ]
