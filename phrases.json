@@ -6249,5 +6249,62 @@
     ],
     "dialog_zh": "A：我今晚不去派对了。B：为什么？我还以为你挺期待的。",
     "tip": "How come 后面接陈述句语序，不倒装：说 How come you're late?，不说 How come are you late?；比 Why 听起来更随意、不像质问。"
+  },
+  {
+    "phrase": "Why bother?",
+    "slug": "why-bother",
+    "sent_at": "2026-12-03 15:30",
+    "literal": "为什么要费事？",
+    "meaning": "何必呢？／费那个劲干嘛？（觉得做某事没用、不值得花力气）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "Should I iron this shirt before the meeting?"
+      },
+      {
+        "who": "B",
+        "en": "Why bother? You'll be wearing a jacket over it anyway."
+      }
+    ],
+    "dialog_zh": "A：开会前我要不要把这件衬衫熨一下？B：何必呢？反正你外面还要穿外套。",
+    "tip": "语气偏无奈或劝人别白费力，单独用时像“算了吧”；也可接动词 -ing：Why bother trying? 对别人认真做的事说出来可能显得泼冷水。"
+  },
+  {
+    "phrase": "Are you kidding me?",
+    "slug": "are-you-kidding-me",
+    "sent_at": "2026-12-03 15:30",
+    "literal": "你在跟我开玩笑吗？",
+    "meaning": "你开什么玩笑？／不会吧！（对离谱、难以置信的事表示震惊、不满或惊喜）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "The concert tickets sold out in two minutes."
+      },
+      {
+        "who": "B",
+        "en": "Are you kidding me? I was online the whole time!"
+      }
+    ],
+    "dialog_zh": "A：演唱会门票两分钟就卖光了。B：开什么玩笑？我一直守在网上！",
+    "tip": "重音落在 kidding 上，语调决定是生气还是惊喜；比 Are you kidding? 语气更强，正式场合慎用，会显得不满或冲。"
+  },
+  {
+    "phrase": "What's the point?",
+    "slug": "whats-the-point",
+    "sent_at": "2026-12-03 15:30",
+    "literal": "要点是什么？",
+    "meaning": "有什么意义？／有什么用？（觉得做某事徒劳、没必要）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "You should reply to his email."
+      },
+      {
+        "who": "B",
+        "en": "What's the point? He never reads them anyway."
+      }
+    ],
+    "dialog_zh": "A：你应该回他的邮件。B：有什么用？反正他从来不看。",
+    "tip": "后面接具体事情用 of / in + 动词 -ing：What's the point of arguing? 别和 That's the point.（这就是关键）或 What's your point?（你想说什么？）混淆。"
   }
 ]
