@@ -10208,5 +10208,104 @@
   "audio": null,
   "link": "https://www.voachinese.com/a/pa122/1781808.html",
   "link_title": "流行美语第122课"
+ },
+ {
+  "phrase": "What's the catch?",
+  "slug": "whats-the-catch",
+  "sent_at": "2026-12-03 08:00",
+  "literal": "钩子／陷阱是什么？",
+  "meaning": "有什么附加条件？／背后有什么猫腻？（觉得好事来得太容易，怀疑另有代价或隐藏的坏处）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "You can have my old laptop for free."
+   },
+   {
+    "who": "B",
+    "en": "Really? What's the catch?"
+   }
+  ],
+  "dialog_zh": "A：我的旧笔记本电脑白送你。B：真的？有什么条件吗？",
+  "tip": "catch 在这里是名词“隐藏的条件或弊端”，语气带点怀疑但多半是开玩笑式的，朋友间常用；对方常回答 There's no catch.（没任何条件）或 The catch is...（条件是……）。",
+  "audios": [
+   "media/whats-the-catch-1.mp3",
+   "media/whats-the-catch-2.mp3",
+   "media/whats-the-catch-3.mp3"
+  ],
+  "transcripts": [
+   "Do you want to go to a Korean restaurant after work? It's my treat! Sounds good to me. What's the catch? Nothing! I just want you to try Korean food! I asked you the other day...",
+   "I have something for you. Wow, what's this? I cannot take this. No, it's yours. What's the catch?",
+   "It's called \"catch.\" You can say: It's too good to be true. What's the catch? Oh, catch. C-A-T-C-H, catch."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/6607809.html",
+  "link_title": "[VOA 매일영어] 속셈이 뭔가요? What’s the catch?"
+ },
+ {
+  "phrase": "What gives?",
+  "slug": "what-gives",
+  "sent_at": "2026-12-03 08:00",
+  "literal": "什么给出？",
+  "meaning": "怎么回事？／到底出什么事了？（对反常的情况感到意外、不解，有时带点不满）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "You've been ignoring my texts all week. What gives?"
+   },
+   {
+    "who": "B",
+    "en": "Sorry, my phone broke. I just got a new one yesterday."
+   }
+  ],
+  "dialog_zh": "A：你一整周都不回我消息，怎么回事？B：抱歉，我手机坏了，昨天才换了新的。",
+  "tip": "非常随意的口语，和“给”无关，就是 What's going on? 的意思；常带点抱怨口气，适合朋友同事之间，对上级或正式场合改用 What's going on? / Is something wrong?。",
+  "audios": [
+   "media/what-gives-1.mp3",
+   "media/what-gives-2.mp3",
+   "media/what-gives-3.mp3"
+  ],
+  "transcripts": [
+   "...out my resume tomorrow. Wow, I've never seen you this angry before. What gives? Pat just chewed me out for the third time this week. In pu-",
+   "[Chinese] It's a Halloween thing? Hey! [...] Kevin, what gives? This is called \"Livin' the Dream.\" Dream?",
+   "[Chinese] Our supervisor looks so angry. What gives? [Chinese]"
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voachinese.com/a/2085909.html",
+  "link_title": "礼节美语095 (Dealing With a Bad Boss (1))"
+ },
+ {
+  "phrase": "How come?",
+  "slug": "how-come",
+  "sent_at": "2026-12-03 08:00",
+  "literal": "怎么来的？",
+  "meaning": "为什么？／怎么会这样？（口语里的 why，常带惊讶或好奇，语气比 why 柔和）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I'm not going to the party tonight."
+   },
+   {
+    "who": "B",
+    "en": "How come? I thought you were looking forward to it."
+   }
+  ],
+  "dialog_zh": "A：我今晚不去派对了。B：为什么？我还以为你挺期待的。",
+  "tip": "How come 后面接陈述句语序，不倒装：说 How come you're late?，不说 How come are you late?；比 Why 听起来更随意、不像质问。",
+  "audios": [
+   "media/how-come-1.mp3",
+   "media/how-come-2.mp3",
+   "media/how-come-3.mp3"
+  ],
+  "transcripts": [
+   "Is everything okay? Yes, everything's fine. I'm just keeping a low profile these days. How come? Well, I needed to escape from all the social stuff. It's been a bit over-",
+   "[Chinese] Oh my goodness, well, if they're so delicious, how come you say you only eat them once in a blue moon? [Chinese]",
+   "Son, I see there's a new dent in the fender this morning. You didn't say anything about it last night. How come? Now come on. I want to know right now how it happened."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://www.voakorea.com/a/7679050.html",
+  "link_title": "[VOA 매일 영어] 단지 눈에 띄지 않으려고 조용히 지내고 있어요."
  }
 ]

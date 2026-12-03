@@ -6192,5 +6192,62 @@
     ],
     "dialog_zh": "A：我还是觉得你当初该接那份工作。B：别再说了行吗？我已经决定了。",
     "tip": "语气不耐烦，对朋友家人用可以，对上司或陌生人显得不礼貌；和“休息”无关，别跟 get some rest（去休息）混淆。"
+  },
+  {
+    "phrase": "What's the catch?",
+    "slug": "whats-the-catch",
+    "sent_at": "2026-12-03 08:00",
+    "literal": "钩子／陷阱是什么？",
+    "meaning": "有什么附加条件？／背后有什么猫腻？（觉得好事来得太容易，怀疑另有代价或隐藏的坏处）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "You can have my old laptop for free."
+      },
+      {
+        "who": "B",
+        "en": "Really? What's the catch?"
+      }
+    ],
+    "dialog_zh": "A：我的旧笔记本电脑白送你。B：真的？有什么条件吗？",
+    "tip": "catch 在这里是名词“隐藏的条件或弊端”，语气带点怀疑但多半是开玩笑式的，朋友间常用；对方常回答 There's no catch.（没任何条件）或 The catch is...（条件是……）。"
+  },
+  {
+    "phrase": "What gives?",
+    "slug": "what-gives",
+    "sent_at": "2026-12-03 08:00",
+    "literal": "什么给出？",
+    "meaning": "怎么回事？／到底出什么事了？（对反常的情况感到意外、不解，有时带点不满）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "You've been ignoring my texts all week. What gives?"
+      },
+      {
+        "who": "B",
+        "en": "Sorry, my phone broke. I just got a new one yesterday."
+      }
+    ],
+    "dialog_zh": "A：你一整周都不回我消息，怎么回事？B：抱歉，我手机坏了，昨天才换了新的。",
+    "tip": "非常随意的口语，和“给”无关，就是 What's going on? 的意思；常带点抱怨口气，适合朋友同事之间，对上级或正式场合改用 What's going on? / Is something wrong?。"
+  },
+  {
+    "phrase": "How come?",
+    "slug": "how-come",
+    "sent_at": "2026-12-03 08:00",
+    "literal": "怎么来的？",
+    "meaning": "为什么？／怎么会这样？（口语里的 why，常带惊讶或好奇，语气比 why 柔和）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I'm not going to the party tonight."
+      },
+      {
+        "who": "B",
+        "en": "How come? I thought you were looking forward to it."
+      }
+    ],
+    "dialog_zh": "A：我今晚不去派对了。B：为什么？我还以为你挺期待的。",
+    "tip": "How come 后面接陈述句语序，不倒装：说 How come you're late?，不说 How come are you late?；比 Why 听起来更随意、不像质问。"
   }
 ]
