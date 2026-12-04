@@ -6306,5 +6306,62 @@
     ],
     "dialog_zh": "A：你应该回他的邮件。B：有什么用？反正他从来不看。",
     "tip": "后面接具体事情用 of / in + 动词 -ing：What's the point of arguing? 别和 That's the point.（这就是关键）或 What's your point?（你想说什么？）混淆。"
+  },
+  {
+    "phrase": "Who cares?",
+    "slug": "who-cares",
+    "sent_at": "2026-12-04 08:00",
+    "literal": "谁在乎？",
+    "meaning": "管它呢／谁在乎啊（表示无所谓、不重要；也可表示不屑）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "We'll be a few minutes late for the movie."
+      },
+      {
+        "who": "B",
+        "en": "Who cares? It's just the ads at the start anyway."
+      }
+    ],
+    "dialog_zh": "A：我们看电影要迟到几分钟了。B：管它呢？反正开头都是广告。",
+    "tip": "语气随语调变化：轻松说是“无所谓”，冷淡说会显得不屑甚至失礼，别用来回应别人认真在意的事；后面可接从句：Who cares what they think?"
+  },
+  {
+    "phrase": "Says who?",
+    "slug": "says-who",
+    "sent_at": "2026-12-04 08:00",
+    "literal": "谁说的？",
+    "meaning": "谁说的？／凭什么？（不服气地质疑对方的说法或规定）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "You can't wear sneakers to this party."
+      },
+      {
+        "who": "B",
+        "en": "Says who? The invitation said casual."
+      }
+    ],
+    "dialog_zh": "A：这个派对不能穿运动鞋。B：谁说的？请柬上写的是休闲装。",
+    "tip": "语序是 Says who? 不是 Who says?（后者多用于完整句：Who says you can't?）；语气带挑战意味，对上级或正式场合慎用。"
+  },
+  {
+    "phrase": "Bite off more than you can chew.",
+    "slug": "bite-off-more-than-you-can-chew-again",
+    "sent_at": "2026-12-04 08:00",
+    "literal": "咬下超过自己能嚼的量",
+    "meaning": "揽的事超出自己的能力；贪多嚼不烂",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I signed up for three extra projects this month."
+      },
+      {
+        "who": "B",
+        "en": "Careful. Don't bite off more than you can chew."
+      }
+    ],
+    "dialog_zh": "A：我这个月又报了三个额外项目。B：小心点，别揽太多忙不过来。",
+    "tip": "最常见于 Don't bite off more than you can chew 或 I think I bit off more than I can chew；过去式是 bit off，主语和 you 要随人称改。"
   }
 ]
