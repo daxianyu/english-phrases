@@ -6363,5 +6363,62 @@
     ],
     "dialog_zh": "A：我这个月又报了三个额外项目。B：小心点，别揽太多忙不过来。",
     "tip": "最常见于 Don't bite off more than you can chew 或 I think I bit off more than I can chew；过去式是 bit off，主语和 you 要随人称改。"
+  },
+  {
+    "phrase": "Play devil's advocate.",
+    "slug": "play-devils-advocate-again",
+    "sent_at": "2026-12-04 15:30",
+    "literal": "扮演魔鬼的代言人",
+    "meaning": "故意唱反调（为了把问题想周全，故意站在反方提出质疑，不一定是真心反对）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "I think we should launch the app next week."
+      },
+      {
+        "who": "B",
+        "en": "Just to play devil's advocate, what if the servers can't handle the traffic?"
+      }
+    ],
+    "dialog_zh": "A：我觉得我们下周就该上线这个 App。B：我故意唱个反调啊——要是服务器扛不住流量怎么办？",
+    "tip": "常说 Just to play devil's advocate... 或 I'm just playing devil's advocate here，先声明一下能让质疑听起来不冒犯；devil's 带撇号，前面一般不加 the（也有人说 play the devil's advocate）。"
+  },
+  {
+    "phrase": "Take it with a grain of salt.",
+    "slug": "take-it-with-a-grain-of-salt-again",
+    "sent_at": "2026-12-04 15:30",
+    "literal": "就着一粒盐吃下去",
+    "meaning": "别全信／半信半疑地听（对说法保留怀疑）",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "My cousin says this stock will double by next month."
+      },
+      {
+        "who": "B",
+        "en": "I'd take that with a grain of salt. He said the same thing last year."
+      }
+    ],
+    "dialog_zh": "A：我表哥说这只股票下个月会翻倍。B：这话我会打个折听。他去年也这么说过。",
+    "tip": "it 常换成具体的内容：take what he says with a grain of salt；英式英语多说 a pinch of salt。是“别全信”，不是“完全不信”。"
+  },
+  {
+    "phrase": "The elephant in the room.",
+    "slug": "the-elephant-in-the-room-again",
+    "sent_at": "2026-12-04 15:30",
+    "literal": "房间里的大象",
+    "meaning": "大家都心知肚明、却避而不谈的明显问题",
+    "dialog": [
+      {
+        "who": "A",
+        "en": "The meeting went fine, but nobody mentioned the budget cuts."
+      },
+      {
+        "who": "B",
+        "en": "Yeah, that's the elephant in the room. Someone has to bring it up."
+      }
+    ],
+    "dialog_zh": "A：会开得还行，可是没人提预算削减的事。B：是啊，那就是大家都回避的问题，总得有人提出来。",
+    "tip": "常和 address / talk about / ignore 搭配：Let's address the elephant in the room（咱们直说那个大家都回避的问题吧），带 the，是固定说法。"
   }
 ]

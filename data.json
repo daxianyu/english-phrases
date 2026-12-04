@@ -10497,5 +10497,104 @@
   "audio": null,
   "link": "https://learningenglish.voanews.com/a/don-t-bite-off-more-than-you-can-chew-/5212592.html",
   "link_title": "Don't Bite Off More Than You Can Chew"
+ },
+ {
+  "phrase": "Play devil's advocate.",
+  "slug": "play-devils-advocate-again",
+  "sent_at": "2026-12-04 15:30",
+  "literal": "扮演魔鬼的代言人",
+  "meaning": "故意唱反调（为了把问题想周全，故意站在反方提出质疑，不一定是真心反对）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "I think we should launch the app next week."
+   },
+   {
+    "who": "B",
+    "en": "Just to play devil's advocate, what if the servers can't handle the traffic?"
+   }
+  ],
+  "dialog_zh": "A：我觉得我们下周就该上线这个 App。B：我故意唱个反调啊——要是服务器扛不住流量怎么办？",
+  "tip": "常说 Just to play devil's advocate... 或 I'm just playing devil's advocate here，先声明一下能让质疑听起来不冒犯；devil's 带撇号，前面一般不加 the（也有人说 play the devil's advocate）。",
+  "audios": [
+   "media/play-devils-advocate-again-1.mp3",
+   "media/play-devils-advocate-again-2.mp3",
+   "media/play-devils-advocate-again-3.mp3"
+  ],
+  "transcripts": [
+   "It has a lot of meaning in just two words. When you play devil's advocate, you say things you do not really believe, just to start an argument.",
+   "I hate to play devil's advocate, but doesn't everyone who does business here pay kickbacks? It's a part of the local culture.",
+   "[Korean speech] Playing devil's advocate here. [Korean speech] Some people..."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://learningenglish.voanews.com/a/the-devil-is-everywhere-idioms/2502364.html",
+  "link_title": "A Halloween Special: The Devil is Everywhere (VOA Learning English)"
+ },
+ {
+  "phrase": "Take it with a grain of salt.",
+  "slug": "take-it-with-a-grain-of-salt-again",
+  "sent_at": "2026-12-04 15:30",
+  "literal": "就着一粒盐吃下去",
+  "meaning": "别全信／半信半疑地听（对说法保留怀疑）",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "My cousin says this stock will double by next month."
+   },
+   {
+    "who": "B",
+    "en": "I'd take that with a grain of salt. He said the same thing last year."
+   }
+  ],
+  "dialog_zh": "A：我表哥说这只股票下个月会翻倍。B：这话我会打个折听。他去年也这么说过。",
+  "tip": "it 常换成具体的内容：take what he says with a grain of salt；英式英语多说 a pinch of salt。是“别全信”，不是“完全不信”。",
+  "audios": [
+   "media/take-it-with-a-grain-of-salt-again-1.mp3",
+   "media/take-it-with-a-grain-of-salt-again-2.mp3",
+   "media/take-it-with-a-grain-of-salt-again-3.mp3"
+  ],
+  "transcripts": [
+   "away. But these stories about bad luck should be taken with a grain of salt. In other words, listen to a story or an explanation with",
+   "that seemed bigger than life. So we had to take it with a grain of salt. That is, we could not believe everything he told us.",
+   "city and become a poet. I take this information with a grain of salt. I've heard these kinds of plans from him before."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://learningenglish.voanews.com/a/salt-is-more-than-a-four-letter-word/2545883.html",
+  "link_title": "Salt Is More Than a Four-Letter Word"
+ },
+ {
+  "phrase": "The elephant in the room.",
+  "slug": "the-elephant-in-the-room-again",
+  "sent_at": "2026-12-04 15:30",
+  "literal": "房间里的大象",
+  "meaning": "大家都心知肚明、却避而不谈的明显问题",
+  "dialog": [
+   {
+    "who": "A",
+    "en": "The meeting went fine, but nobody mentioned the budget cuts."
+   },
+   {
+    "who": "B",
+    "en": "Yeah, that's the elephant in the room. Someone has to bring it up."
+   }
+  ],
+  "dialog_zh": "A：会开得还行，可是没人提预算削减的事。B：是啊，那就是大家都回避的问题，总得有人提出来。",
+  "tip": "常和 address / talk about / ignore 搭配：Let's address the elephant in the room（咱们直说那个大家都回避的问题吧），带 the，是固定说法。",
+  "audios": [
+   "media/the-elephant-in-the-room-again-1.mp3",
+   "media/the-elephant-in-the-room-again-2.mp3",
+   "media/the-elephant-in-the-room-again-3.mp3"
+  ],
+  "transcripts": [
+   "Just sit there and nod your head like I do. But nobody is willing to talk about the elephant in the room. What elephant? The fact that our company has no",
+   "to continue, often used in negative statements. Elephant in the room, idiom, an obvious problem or difficult situation.",
+   "between the United States and Japan. A lot of it is driven by China. It's kind of the elephant in the room, if you will. China's aggressive actions in the South China Sea and also in the St. Khokkadayu."
+  ],
+  "video": null,
+  "audio": null,
+  "link": "https://learningenglish.voanews.com/a/2741426.html",
+  "link_title": "English in a Minute: Elephant in the Room"
  }
 ]
